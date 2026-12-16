@@ -1,4 +1,4 @@
-%md
+
 ### Presentation outline (8 content slides, plus title and references)
 
 The title slide introduces *Text Mining on Mental Health* and BigDataCompany. Frame the talk as a consulting update: **from raw posts and network relationships to a working emotional-monitoring prototype**.
